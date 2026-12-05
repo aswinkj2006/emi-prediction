@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>EMIPredict AI — Loan Eligibility &amp; Max EMI Prediction</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#312E81" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#4F46E5" stroke-width="2" />
+
+  <g transform="translate(64, 68)">
+    <rect x="0" y="0" width="290" height="36" rx="18" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.5" />
+    <text x="145" y="24" text-anchor="middle" fill="#DBEAFE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">DUAL-TASK FINTECH ML</text>
+
+    <text x="0" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5">EMIPredict AI</text>
+
+    <text x="0" y="164" fill="#E0E7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">EMI eligibility classification and max monthly EMI</text>
+    <text x="0" y="194" fill="#E0E7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">regression with MLflow tracking and Streamlit UI.</text>
+
+    <g transform="translate(0, 236)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">
+      <rect x="0" y="0" width="136" height="38" rx="10" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.5" />
+      <text x="68" y="25" text-anchor="middle" fill="#DBEAFE">XGBoost</text>
+
+      <rect x="150" y="0" width="136" height="38" rx="10" fill="#1E3A8A" stroke="#34D399" stroke-width="1.5" />
+      <text x="218" y="25" text-anchor="middle" fill="#6EE7B7">MLflow</text>
+
+      <rect x="300" y="0" width="144" height="38" rx="10" fill="#1E3A8A" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="372" y="25" text-anchor="middle" fill="#FCD34D">Streamlit</text>
+    </g>
+  </g>
+
+  <g transform="translate(656, 48)">
+    <rect x="0" y="0" width="480" height="324" rx="20" fill="#131636" stroke="#4F46E5" stroke-width="2" />
+    <text x="28" y="40" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">END-TO-END ML PIPELINE</text>
+    <line x1="0" y1="60" x2="480" y2="60" stroke="#3730A3" stroke-width="1.5" />
+
+    <g transform="translate(28, 84)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">
+      <rect x="0" y="0" width="424" height="44" rx="10" fill="#1E2452" stroke="#60A5FA" stroke-width="1.5" />
+      <text x="18" y="28" fill="#F8FAFC" font-weight="600">1. Preprocessing &amp; Imbalanced Handling</text>
+
+      <rect x="0" y="58" width="424" height="44" rx="10" fill="#1E2452" stroke="#34D399" stroke-width="1.5" />
+      <text x="18" y="86" fill="#F8FAFC" font-weight="600">2. Classification + Regression Training</text>
+
+      <rect x="0" y="116" width="424" height="44" rx="10" fill="#1E2452" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="18" y="144" fill="#F8FAFC" font-weight="600">3. MLflow Logging &amp; Plotly Dashboard</text>
+    </g>
+
+    <line x1="0" y1="270" x2="480" y2="270" stroke="#3730A3" stroke-width="1.5" />
+    <text x="28" y="302" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">run_all.py · scikit-learn · XGBoost · Plotly</text>
+  </g>
+</svg>
